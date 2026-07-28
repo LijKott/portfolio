@@ -1,5 +1,6 @@
 import "../styles/global.css"
 import "./Award.css"
+import SkillTag from './SkillTag';
 
 const Award = ({ awardName, description, skills, imageUrl, altText }) => {
 
