@@ -28,6 +28,7 @@
   border-radius: 50%;
   border: 5px solid var(--color-green);
   object-fit: cover;
+  object-position: center top;
   display: block;
 }
 

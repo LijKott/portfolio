@@ -24,7 +24,7 @@ function Navbar() {
         <a href="#about">About</a>
         <a href="#career">Career</a>
         <a href="#projects">Projects</a>
-        <a href="#Awards">awards</a>
+        <a href="#awards">Awards</a>
       </div>
       <hr />
     </nav>

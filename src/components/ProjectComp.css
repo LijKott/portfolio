@@ -10,6 +10,8 @@
 .skill-tags {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
+  row-gap: 8px;
   margin-top: 10px;
 }
 
